@@ -5,7 +5,7 @@ function toggle(open) {
 }
 menu.onclick = () => toggle(menu.getAttribute('aria-expanded') !== 'true')
 const slide = document.querySelector('#slide'), viewer = document.querySelector('dialog')
-const photos = [...document.querySelectorAll('.gallery img')]
+const photos = [...document.querySelectorAll('.gallery img, .microgrid img')]
 const featured = [
   ['bee','Penstemon','Bumblebee visiting purple Penstemon flowers'],
   ['GlacierMist','Glacier National Park','Morning mist over a mountain valley'],

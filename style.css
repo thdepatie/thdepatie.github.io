@@ -102,3 +102,10 @@ dialog .controls span{max-width:55%}
 .hero:before{background:linear-gradient(180deg,#10160ee0,transparent 30%,transparent 70%,#14120faa),linear-gradient(90deg,#10170fce,rgba(19,26,16,.63) 36%,transparent 71%)}
 }
 @media(max-width:650px){#slide[src$="bee.webp"]{object-position:39% 50%}}
+.micros{border-top:1px solid var(--line);padding-block:55px}
+.microgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:32px}
+figure{margin:0;font-size:15px}
+.microgrid button{cursor:zoom-in;width:100%}
+.pair img{aspect-ratio:2;object-position:center 38%}
+.pair img+img{aspect-ratio:auto;margin-top:12px}
+@media(max-width:700px){.microgrid{grid-template-columns:1fr}.micros{max-width:480px;margin:auto}}
