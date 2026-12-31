@@ -137,3 +137,5 @@ footer .bar{gap:12px 24px;flex-wrap:wrap}
 footer .bar{flex-direction:column}
 .lead{margin-bottom:30px}
 }
+
+.cv-row{display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px;margin-top:22px}
