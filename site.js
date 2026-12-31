@@ -7,11 +7,17 @@ menu.onclick = () => toggle(menu.getAttribute('aria-expanded') !== 'true')
 const slide = document.querySelector('#slide'), viewer = document.querySelector('dialog')
 const photos = [...document.querySelectorAll('.gallery img, .microgrid img')]
 const featured = [
-  ['bee','Penstemon','Bumblebee visiting purple Penstemon flowers'],
+  ['bee','Penstemon smallii','Bumblebee visiting purple Penstemon smallii flowers'],
   ['GlacierMist','Glacier National Park','Morning mist over a mountain valley'],
-  ['white','Penstemon','White Penstemon flowers'],
-  ['GlacierBfly2','Butterfly on clover','Yellow butterfly visiting clover']
+  ['white','Penstemon hirsutus','White Penstemon hirsutus flowers'],
+  ['monkeyflower','Monkeyflower','Yellow monkeyflower with red spots in its throat']
 ]
+if (slide) {
+  for (const [name] of featured.slice(1)) {
+    const image = new Image()
+    image.src = 'assets/'+name+'.webp'
+  }
+}
 let index = 0
 function show(i){
   const total = slide ? featured.length : photos.length

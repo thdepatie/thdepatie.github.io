@@ -13,7 +13,7 @@ header{border-bottom:1px solid var(--line);position:relative;z-index:3}
 .Home header{position:absolute;width:100%;color:white;border-color:#ffffff40}
 header .bar{height:94px}
 .brand{gap:11px;font:clamp(23px,2.1vw,36px) Georgia,serif;letter-spacing:-.04em}
-nav{gap:clamp(20px,2.6vw,50px);font-size:15px}
+nav{gap:clamp(17px,2.1vw,40px);font-size:clamp(18px,1.34vw,21px)}
 nav a,.brand,.cta,footer a,article a{text-decoration:none}
 nav [aria-current],nav a:hover{box-shadow:0 1px;opacity:1}
 nav a{padding:5px 0}
@@ -50,10 +50,7 @@ p{margin:1em 0;color:#444b43;max-width:61ch}
 .inner{padding-block:70px}
 .inner>h1{margin-bottom:44px}
 .inner>.split:first-of-type{padding-top:8px}
-article{display:grid;grid-template-columns:19% 1fr;padding:40px 0;align-items:start}
-article h2{font-size:clamp(28px,2.6vw,44px);max-width:43ch;line-height:1.15;margin-bottom:20px}
-article p{margin:3px 0}
-.panorama{height:270px}
+
 .gallery{columns:3;column-gap:16px}
 .gallery button{display:block;width:100%;margin-bottom:16px;break-inside:avoid;cursor:zoom-in;overflow:hidden}
 .gallery img{transition:transform .4s}
@@ -65,8 +62,8 @@ dialog .controls{margin-top:15px;justify-content:center}
 .close{display:block;margin:0 0 10px auto}
 body:has(dialog[open]){overflow:hidden}
 footer{background:var(--ink);color:var(--paper);font-size:14px;padding:35px 0}
-@media(max-width:900px){
-#menu{display:block;font-size:16px}
+@media(max-width:990px){
+#menu{display:block;font-size:18px}
 nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--paper);color:var(--ink);padding:25px;gap:12px}
 #menu[aria-expanded=true]+nav{display:flex;flex-direction:column}
 header .bar{height:75px}
@@ -96,7 +93,7 @@ footer .bar{flex-direction:column;gap:12px}
 .gallery button{margin-bottom:8px}
 dialog .controls span{max-width:55%}
 }
-@media(min-width:901px){
+@media(min-width:991px){
 .hero{overflow:hidden;background:#141a10}
 #slide[src$="bee.webp"]{left:9%;mask-image:linear-gradient(90deg,transparent,#000 19%)}
 .hero:before{background:linear-gradient(180deg,#10160ee0,transparent 30%,transparent 70%,#14120faa),linear-gradient(90deg,#10170fce,rgba(19,26,16,.63) 36%,transparent 71%)}
@@ -109,3 +106,34 @@ figure{margin:0;font-size:15px}
 .pair img{aspect-ratio:2;object-position:center 38%}
 .pair img+img{aspect-ratio:auto;margin-top:12px}
 @media(max-width:700px){.microgrid{grid-template-columns:1fr}.micros{max-width:480px;margin:auto}}
+.lead{max-width:73ch;font:clamp(20px,1.7vw,27px)/1.52 Georgia,serif;margin:-16px 0 52px}
+.pair img+img{mix-blend-mode:multiply}
+.rights{margin:-20px 0 34px}
+.Contact main .inat{margin-left:18px}
+footer .bar{gap:12px 24px;flex-wrap:wrap}
+.Publications .inner{max-width:1160px}
+.Publications h2{font-size:clamp(29px,2.6vw,40px);letter-spacing:-.03em;margin:0 0 24px}
+.Publications article{display:grid;grid-template-columns:24% 1fr;align-items:center;gap:6%;padding:36px 0}
+.Publications article img{max-height:215px;object-fit:contain}
+.Publications h3{font:400 clamp(24px,2.15vw,34px)/1.19 Georgia,serif;letter-spacing:-.025em;margin:0 0 14px}
+.Publications figcaption,.date{font-size:14px;color:#525d53}
+.Publications figcaption{text-align:center;margin-top:10px}
+.Publications figcaption a{text-decoration:underline}
+.citation{display:flex;gap:10px 22px;align-items:center;flex-wrap:wrap}
+.pdf{display:inline-flex;text-decoration:none;border:1px solid #646f61;padding:6px 17px;font-size:15px;border-radius:30px;align-items:center}
+.pdf:hover{color:var(--paper);background:var(--ink);opacity:1}
+.future{border-top:1px solid var(--line);padding:32px 0}
+.future h2{margin-bottom:10px}
+.future small{font-size:.7em;letter-spacing:0}
+.future p{margin:0}
+@media(min-width:701px){
+#slide[src$="monkeyflower.webp"]{left:20%;mask-image:linear-gradient(90deg,transparent,#000 22%)}
+.hero{overflow:hidden}
+}
+@media(max-width:700px){
+.Publications article{grid-template-columns:1fr;gap:18px;padding:30px 0}
+.Publications figure{max-width:260px;margin:auto}
+.Home #caption{max-width:42%}
+footer .bar{flex-direction:column}
+.lead{margin-bottom:30px}
+}
